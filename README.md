@@ -1,52 +1,40 @@
 # Hi, I'm Priyanka 👋
 
-**Frontend Developer · Stockholm, Sweden · Open to Frontend / Data-AI roles**
+I'm a frontend developer in Stockholm. I like building things that feel simple to use, and lately I've been getting into AI agents and machine learning with Python.
 
-I'm a frontend developer building toward data & AI engineering. I'm the solo developer of **[Haus](https://hausin.app)** — a live financial-health platform for Brazilian users with a 10-question weighted scoring algorithm, ~100 beta users, bilingual (EN/PT-BR) support, and investment projections charted with Recharts. I also work part-time at **Swirl**, a wine platform startup, where I shipped push notifications and a cross-platform "Send to Friend" deep-linking feature on their live iOS/Android app.
+Right now I work part-time at **Swirl**, a wine startup, and I'm looking for my next role in Stockholm or with a remote-friendly team.
 
-I'm currently deepening my data & AI skills and actively looking for frontend or data/AI-adjacent roles in Stockholm's startup ecosystem.
+## What I've been building
 
----
+**[Haus](https://hausin.app)**: a financial health platform for Brazilian users. I built it on my own, from the first idea to launch. Users answer 10 questions and get a weighted score. It has investment projections with Recharts, PDF reports, English and Portuguese support, and an accessible UI. About 100 people have tried it in beta.
 
-## What I'm building
+**Swirl**: I built the public Explore page and the Share Wine flow in Next.js. I also co-built an internal CMS tool with Claude Code and taught myself Flutter, so I could add push notifications and deep linking to the mobile app.
 
-- **Haus** — solo-built, full-stack MVP: weighted financial health scoring, Recharts investment projections, PDF report generation, WCAG-accessible UI, CI/CD via GitHub Actions → Vercel. Live at [hausin.app](https://hausin.app).
-- **Swirl** — part-time frontend developer (Sep 2025–present): built the public Explore page and Share Wine web flow in Next.js, and implemented OneSignal push notifications + Universal Links deep-linking on the Flutter mobile app — including diagnosing Instagram's in-app browser WebView blocking Universal Links.
-- **ML classification project** — trained Logistic Regression and Random Forest models on the Google Play Store dataset (~80% accuracy), including catching and fixing a data-leakage bug. See [google-playstore-rating-prediction](#).
+**[Swirl Tasting Game](https://games.swirlyourwines.com/)**: a small interactive wine game. Players guess a wine's character step by step. I designed the whole flow: steps, scoring and results.
 
----
+**Machine learning and AI**
+- [google-playstore-rating-prediction](https://github.com/priyanka8637kumari/google-playstore-rating-prediction): predicts app ratings with Logistic Regression and Random Forest (about 80% accuracy). I also found and fixed a data-leakage bug along the way.
+- [openalex-ai-trends-jp1](https://github.com/priyanka8637kumari/openalex-ai-trends-jp1): a look at AI research trends using the OpenAlex API.
+- A multi-agent job-chain project in Python (Databricks, Groq, Tavily, JobTech). Still in progress.
 
-## Tech stack
+## What I work with
 
-**Frontend:** React, Next.js 15, TypeScript, JavaScript, Tailwind CSS, shadcn/ui
-**Mobile:** Flutter, Dart
-**Backend & APIs:** REST APIs, Node.js, Express.js, PostgreSQL (Neon), MongoDB, Strapi
-**Data & AI:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn
-**Auth & tooling:** NextAuth, OAuth, Resend, Git, GitHub, Vercel, Figma, GitHub Actions
-**AI-assisted dev:** GitHub Copilot, Claude Code
-
----
+- **Frontend:** React, Next.js 15, TypeScript, JavaScript, Tailwind CSS, shadcn/ui
+- **Mobile:** Flutter, Dart
+- **Backend:** Node.js, Express, REST APIs, PostgreSQL, MongoDB, Strapi
+- **Python and AI:** Pandas, scikit-learn, Matplotlib, Seaborn, LLM agents
+- **Tools:** Git, GitHub Actions, Vercel, Figma, NextAuth, Resend
+- **AI-assisted development:** Claude Code, GitHub Copilot
 
 ## Background
 
 - Frontend Developer Programme, Hyper Island, Stockholm
 - Python Programming for AI Development, IT-Högskolan, Stockholm
 
----
+## Let's talk
 
-## Let's connect
+- Portfolio: [pri08.netlify.app](https://pri08.netlify.app/)
+- LinkedIn: [priyanka-kumari](https://linkedin.com/in/priyanka-kumari-995901274)
+- Email: prisri0801@gmail.com
 
-- **Portfolio:** [pri08.netlify.app/](https://pri08.netlify.app/)
-- **LinkedIn:** [linkedin.com/in/priyanka-kumari-995901274](https://www.linkedin.com/in/priyanka-kumari-995901274/)
-- **Email:** prisri0801@gmail.com
-
-**Currently:** Frontend Developer (part-time) at Swirl · Building Haus solo · Studying data & AI
-**Looking for:** Frontend Developer roles, with growing interest in data/AI-adjacent positions, in Stockholm or remote-friendly teams
-
-
- 
-
-
-
-
-
+Always happy to talk about frontend, AI or wine apps 🍷
